@@ -86,7 +86,7 @@ On Windows (PowerShell): `$env:UV_PROJECT_ENVIRONMENT = "venv"; uv sync`, then
 
 ## Pipeline template
 
-`meshroom/linoUniPsRnbNeus2.mgt` (*File > New Pipeline > Lino Uni Ps Rnb Neus2*) runs the structure-from-motion of
+`meshroom/multiViewPhotometricStereoRnbneus2.mgt` (*File > New Pipeline > Multi View Photometric Stereo Rnbneus2*) runs the structure-from-motion of
 AliceVision, segments the object with SAM 3, exports the undistorted images, estimates the normals with `LINOUniPS` and
 reconstructs the mesh with `RNbNeuS2` (quick settings: 1000 steps, resolution 512).
 
@@ -216,7 +216,7 @@ On Windows (PowerShell): `$env:RNB_NEUS2_TESTBED_PATH = "C:\path\to\RNb-NeuS2\bu
 ```
 mrRNbNeuS2/
 ├── meshroom/
-│   ├── linoUniPsRnbNeus2.mgt      # Pipeline template
+│   ├── multiViewPhotometricStereoRnbneus2.mgt      # Pipeline template
 │   └── RNb-NeuS2/
 │       ├── __init__.py
 │       └── RNbNeuS2.py            # Meshroom node definition
